@@ -115,7 +115,7 @@ FROM utV
 SELECT *
 FROM utB
 ;
-WITH t AS (SELECT ISNULL(SUM(B_VOL), 0) AS sum
+WITH t AS (SELECT COALESCE(SUM(B_VOL), 0) AS sum
            FROM utB
                     RIGHT JOIN utQ ON utB.B_Q_ID = utQ.Q_ID
            GROUP BY utQ.Q_ID)
