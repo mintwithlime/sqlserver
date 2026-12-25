@@ -8,7 +8,6 @@
     <file url="file://$PROJECT_DIR$/lectures/01.-2. Типы данных.sql" dialect="TSQL" />
     <file url="file://$PROJECT_DIR$/lectures/01.-3. Функции  Transact-SQL.sql" dialect="TSQL" />
     <file url="file://$PROJECT_DIR$/lectures/02. Подзапросы независимые и коррелированные.sql" dialect="TSQL" />
-    <file url="file://$PROJECT_DIR$/lectures/02. Функции ранжирования. ROW_NUMBER.sql" dialect="GenericSQL" />
     <file url="file://$PROJECT_DIR$/lectures/03. Предложение Where. Логические операторы2.sql" dialect="TSQL" />
     <file url="file://$PROJECT_DIR$/lectures/03. Табличные выражения. Производные таблицы.sql" dialect="TSQL" />
     <file url="file://$PROJECT_DIR$/lectures/04. Обобщенные табличные выражения(CTE).sql" dialect="TSQL" />

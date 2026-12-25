@@ -3,8 +3,9 @@
   <component name="DataSourcePerFileMappings">
     <file url="file://$PROJECT_DIR$/lectures/01. Статистические оконные функции.sql" value="52c7764c-03a2-4dfc-a01a-46293c94ac7b" />
     <file url="file://$PROJECT_DIR$/lectures/01.-3. Функции  Transact-SQL.sql" value="52c7764c-03a2-4dfc-a01a-46293c94ac7b" />
+    <file url="file://$PROJECT_DIR$/lectures/02. Функции ранжирования. ROW_NUMBER.sql" value="52c7764c-03a2-4dfc-a01a-46293c94ac7b" />
+    <file url="file://$PROJECT_DIR$/lectures/02.-1. Использование ROW_NUMBER для удаления дубликатов строк.sql" value="52c7764c-03a2-4dfc-a01a-46293c94ac7b" />
     <file url="file://$PROJECT_DIR$/lectures/03. Предложение Where. Логические операторы2.sql" value="52c7764c-03a2-4dfc-a01a-46293c94ac7b" />
     <file url="file://$PROJECT_DIR$/sql-ex/allsql-ex.sql" value="52c7764c-03a2-4dfc-a01a-46293c94ac7b" />
-    <file url="file://$PROJECT_DIR$/sql-ex/labs_dml.sql" value="0d18d429-91eb-4359-9cd7-874151b91ea1" />
   </component>
 </project>
